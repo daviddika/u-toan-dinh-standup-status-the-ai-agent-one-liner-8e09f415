@@ -1,0 +1,1 @@
+Yesterday: shipped the feature. Today: negotiating with the test suite, which claims the feature is a rumor. Blockers: the tests filed a complaint.
